@@ -1,0 +1,17 @@
+# IntelliJ IDEA project files
+*.iml
+.idea/
+
+# Build output
+out/
+build/
+target/
+
+# OS files
+.DS_Store
+
+# User data / runtime files
+users.db
+
+# Logs
+*.log
